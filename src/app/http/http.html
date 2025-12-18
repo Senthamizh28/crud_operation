@@ -1,0 +1,20 @@
+<h2>post</h2>
+<h1>add form</h1>
+<form action="" (submit)="submitPost()">
+    <input [(ngModel)]="newPost.title" type="text" name="title" placeholder="title">
+    <input  [(ngModel)]= "newPost.body"  type="text" name="body" placeholder="body">
+    <button type="submit">create</button>
+</form>
+
+<ul >
+    <li *ngFor="let post of posts">
+        <div>
+            <strong>{{post.title}}</strong> 
+            <div >
+                   {{post.body}}
+            </div>
+            <button>edit</button>  <button (click)="deletePost(post.id)">delete</button>
+        </div>
+    </li>
+</ul>
+
